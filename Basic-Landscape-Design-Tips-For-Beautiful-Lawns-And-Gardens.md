@@ -1,0 +1,14 @@
+Landscaping is an art. Like interior design, many people use their lawns to express who they are. A property's exterior appearance is just as important as it looks inside. The earth is the landscaper's canvas. Flowers, trees, hardscaping, and water are the paintbrushes and tools that these artists use to express their individual tastes. Following simple landscaping, tips make it possible for anyone to build their dream garden.
+When deciding on a landscape design it is important to take weather into consideration. Planting beautiful flowers in the summer does little good if they will all die in the winter and need to be replanted. Different plant species and types of landscaping will be required depending on where you live. Beautiful gardens and lawns should be as easy to maintain as they are aesthetically pleasing.
+
+Gardens that are brimming with flowers are one of the most popular landscaping designs. Having a garden that is full of color and vibrancy is how most people measure the success of their yards. When planting flowers it is important to layer them in the terrain. If you have three rows of plants make sure that the shortest is in front and the tallest in the back so that their colors and flowers can easily be seen.
+
+Trees are another essential part of an overall landscape design. Trees can serve different functions. Some trees are planted for shade. Others are planted just because they are pretty. It is important to consider all aspects of a tree's function before planting. Its final size must also be evaluated if being planted near a residence while still young. Many people find that they have inadvertently planted, what will become, a very large tree much too close to the house.
+
+Hard-scaping is a term for pieces of landscaping that are not plants or trees. It includes fountains, fences, decorative statues, and bird feeders. These pieces can give your garden a feeling of diversity and fullness.
+
+Water effects add class and tranquility to any garden. Fountains and small reflecting ponds give any outdoor space a peaceful air about them. The sound of water running can be extremely relaxing. Small pools and fountains can be surprisingly inexpensive and easy to install.
+
+Landscaping design is like any other art in that there are no hard and fast rules. There are guidelines that should be followed based on geographic location, but even these guidelines are not set in stone. The perfect garden and yard are a matter of personal taste. Finding landscape design tips that suit your personal taste is the first step to building the perfect outdoor space.
+
+Dennis Murray, is an award-winning [landscape designer](https://www.meadowbrookdesign.com/) providing affordable landscape designs for Meadowbrook homeowners. His creative, energy-efficient, and low-maintenance designs have improved the values of numerous homes by thousands of dollars.
